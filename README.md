@@ -18,11 +18,11 @@ This repository contains the Python code for three redistricting puzzles set by 
 
 **Maine.** The only valid division has districts of 666,284 and 662,077 people.
 
-![The solution for Maine](maine_result_1.png)
+![The solution for Maine](maine_result.png)
 
 **Oregon.** The largest county, O36, has 735,334 people. Its district is either too small or too big, whichever neighbours are added.
 
-![Why Oregon is impossible](oregon_result_1.png)
+![Why Oregon is impossible](oregon_result.png)
 
 **South Carolina.** The two large counties S43 and S40 need separate districts. There are only four possible districts for S43, and each one leaves S40 without a valid district. The first choice is shown here.
 
@@ -58,16 +58,28 @@ In Google Colab, run `!pip install gurobipy` in the first cell and paste one pro
 
 The free licence included with `gurobipy` is large enough for these puzzles. Maine and Oregon take a few seconds, and South Carolina takes less than a minute.
 
-## Output
+## Figures
 
-Each program prints its answer and saves its figures as PDF and PNG files in the current folder.
-
-| Figure | Content |
+| File | Content |
 | :--- | :--- |
-| `maine_map`, `oregon_map`, `south_carolina_map` | The puzzle maps, drawn again with short labels |
-| `maine_result_1` | The two districts of Maine |
-| `oregon_result_1` | The neighbours of O36 |
-| `south_carolina_result_1` to `south_carolina_result_4` | The four choices for S43 |
+| `maine_problem.png` | The Maine puzzle, drawn again with short labels |
+| `maine_result.png` | The two districts of Maine |
+| `oregon_problem.png` | The Oregon puzzle, drawn again with short labels |
+| `oregon_result.png` | Why the largest county, O36, cannot reach the correct population |
+| `south_carolina_problem.png` | The South Carolina puzzle, drawn again with short labels |
+| `south_carolina_result_1.png` to `south_carolina_result_4.png` | The four choices for S43 |
+
+Each program prints its answer and saves its figures as PDF and PNG files in the current folder. Some figures were renamed for this repository:
+
+| Name saved by the program | Name in this repository |
+| :--- | :--- |
+| `maine_map.png` | `maine_problem.png` |
+| `maine_result_1.png` | `maine_result.png` |
+| `oregon_map.png` | `oregon_problem.png` |
+| `oregon_result_1.png` | `oregon_result.png` |
+| `south_carolina_map.png` | `south_carolina_problem.png` |
+
+The four South Carolina result figures keep the same names.
 
 The figures use Times New Roman. If this font is not installed, a similar font is used.
 

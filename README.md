@@ -95,4 +95,4 @@ If the districts around the roots cannot exist, then the full map cannot exist e
 
 ## Credits
 
-The puzzles were created by Professor Austin Buchanan. The county connections were compared with the [County Adjacency File](https://www2.census.gov/geo/docs/reference/county_adjacency.txt) of the U.S. Census Bureau.
+The puzzles were created by Dr. Austin Buchanan. The county connections were compared with the [County Adjacency File](https://www2.census.gov/geo/docs/reference/county_adjacency.txt) of the U.S. Census Bureau.
